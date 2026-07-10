@@ -1,0 +1,139 @@
+.App {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* Header / Nav */
+header {
+  background-color: var(--color-highlight-white);
+  padding: 1rem 1.5rem;
+}
+
+.nav-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: var(--color-primary-green);
+}
+
+.nav-toggle {
+  display: none;
+  background: none;
+  border: none;
+  font-size: 1.5rem;
+}
+
+.nav-links {
+  display: flex;
+  gap: 1.5rem;
+  list-style: none;
+  padding: 0;
+  margin: 1rem 0 0;
+}
+
+.nav-links a {
+  font-weight: 600;
+}
+
+@media (max-width: 640px) {
+  .nav-toggle {
+    display: block;
+  }
+  .nav-links {
+    flex-direction: column;
+    gap: 0.75rem;
+    display: none;
+  }
+  .nav-links.open {
+    display: flex;
+  }
+}
+
+/* Hero / Home */
+.hero {
+  background-color: var(--color-primary-green);
+  color: var(--color-highlight-white);
+  padding: 3rem 1.5rem;
+  text-align: center;
+}
+
+.hero h1 {
+  color: var(--color-primary-yellow);
+  margin-bottom: 0;
+}
+
+.btn-primary {
+  display: inline-block;
+  margin-top: 1rem;
+  background-color: var(--color-primary-yellow);
+  color: var(--color-highlight-black);
+  border: none;
+  border-radius: 8px;
+  padding: 0.75rem 1.5rem;
+  font-weight: bold;
+  font-size: 1rem;
+}
+
+.btn-primary:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Booking Form */
+.booking-form {
+  max-width: 480px;
+  margin: 2rem auto;
+  padding: 1.5rem;
+  background-color: var(--color-highlight-white);
+  border-radius: 10px;
+}
+
+.form-field {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 1.25rem;
+}
+
+.form-field label {
+  font-weight: 600;
+  margin-bottom: 0.4rem;
+}
+
+.form-field input,
+.form-field select {
+  padding: 0.6rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+}
+
+.error-message {
+  color: #b00020;
+  font-size: 0.85rem;
+  margin-top: 0.3rem;
+}
+
+/* Confirmation */
+.confirmation {
+  text-align: center;
+  padding: 3rem 1.5rem;
+}
+
+/* Footer */
+footer {
+  margin-top: auto;
+  background-color: var(--color-highlight-black);
+  color: var(--color-highlight-white);
+  padding: 2rem 1.5rem;
+  text-align: center;
+}
+
+.footer-content a {
+  color: var(--color-secondary-peach);
+}
